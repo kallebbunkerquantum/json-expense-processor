@@ -1,0 +1,7 @@
+[
+  {"descricao": "Aluguel", "categoria": "fixo", "valor": 800.0},
+  {"descricao": "Mercado", "categoria": "variavel", "valor": 350.5},
+  {"descricao": "Internet", "categoria": "fixo", "valor": 100.0},
+  {"descricao": "Lanche", "categoria": "variavel", "valor": 45.0},
+  {"descricao": "Assinatura", "categoria": "fixo", "valor": null}
+]
